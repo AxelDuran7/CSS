@@ -1,0 +1,24 @@
+
+#cabecera {
+    background-color: #00edfe;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+}
+
+#cuerpo {
+    background-color: #d2f5fa;
+    color: #333;
+    padding: 40px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+#pie {
+    background-color: #222;
+    color: #ddd;
+    text-align: center;
+    padding: 15px;  
+    font-size: 14px;
+}
